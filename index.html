@@ -1,1 +1,2071 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Transtidal Energy Limited | Oil, Gas & Marine Support Services</title>
+
+    <meta name="description"
+        content="Transtidal Energy is a wholly Indigenous Oil and Gas servicing company, founded in 2012 to assist operator companies in areas of Well Engineering services for green and brown fields.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* =========================================================
+           1. GENERAL STYLES & COLOURS (GREEN, WHITE & BLACK)
+        ========================================================= */
+
+        :root {
+            --primary: #111814;
+            --primary-dark: #070b09;
+            --accent: #1e8449;
+            --accent-hover: #27ae60;
+            --accent-light: #e6f4ec;
+            --white: #ffffff;
+            --light: #f4f7f5;
+            --text: #4a5550;
+            --heading: #0d1410;
+            --border: #e1e8e4;
+            --shadow: 0 12px 35px rgba(7, 11, 9, 0.07);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text);
+            background: var(--white);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section {
+            padding: 95px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 55px;
+        }
+
+        .section-label {
+            color: var(--accent);
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            color: var(--heading);
+            font-size: clamp(28px, 4vw, 40px);
+            line-height: 1.3;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .section-description {
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 27px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            border: 1px solid rgba(255, 255, 255, 0.75);
+            color: var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary-dark);
+        }
+
+        /* =========================================================
+           2. NAVIGATION
+        ========================================================= */
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: var(--white);
+            box-shadow: 0 3px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .nav-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-img {
+            height: 48px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-links .nav-cta {
+            background: var(--primary);
+            color: var(--white);
+            padding: 12px 20px;
+            border-radius: 4px;
+        }
+
+        .nav-links .nav-cta:hover {
+            background: var(--accent);
+            color: var(--white);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--primary);
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* =========================================================
+           3. HERO SECTION
+        ========================================================= */
+
+        .hero {
+            min-height: 700px;
+            padding: 155px 0 90px;
+            background:
+                linear-gradient(90deg, rgba(7, 11, 9, 0.94), rgba(17, 24, 20, 0.72)),
+                url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80') center/cover;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 750px;
+            color: var(--white);
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: rgba(30, 132, 73, 0.2);
+            border: 1px solid rgba(39, 174, 96, 0.55);
+            color: #6ee7a0;
+            padding: 9px 15px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 5.5vw, 58px);
+            line-height: 1.2;
+            margin-bottom: 22px;
+            font-weight: 700;
+        }
+
+        .hero h1 span {
+            color: #4ade80;
+        }
+
+        .hero-description {
+            max-width: 650px;
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 15px;
+            line-height: 1.9;
+            margin-bottom: 32px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 48px;
+            margin-top: 55px;
+            flex-wrap: wrap;
+        }
+
+        .hero-stat strong {
+            display: block;
+            color: #4ade80;
+            font-size: 32px;
+            line-height: 1.2;
+        }
+
+        .hero-stat span {
+            color: rgba(255, 255, 255, 0.82);
+            font-size: 12px;
+        }
+
+        /* =========================================================
+           4. INFINITE CLIENT LOGO SLIDER
+        ========================================================= */
+
+        .clients-section {
+            padding: 55px 0;
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            overflow: hidden;
+        }
+
+        .clients-title {
+            text-align: center;
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        .slider-wrapper {
+            overflow: hidden;
+            position: relative;
+            width: 100%;
+        }
+
+        .slider-wrapper::before,
+        .slider-wrapper::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            width: 90px;
+            height: 100%;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .slider-wrapper::before {
+            left: 0;
+            background: linear-gradient(to right, var(--white), transparent);
+        }
+
+        .slider-wrapper::after {
+            right: 0;
+            background: linear-gradient(to left, var(--white), transparent);
+        }
+
+        .slider-track {
+            display: flex;
+            align-items: center;
+            gap: 55px;
+            width: max-content;
+            animation: scrollLogos 26s linear infinite;
+        }
+
+        .slider-track:hover {
+            animation-play-state: paused;
+        }
+
+        .client-logo-item {
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 68px;
+            width: 150px;
+            padding: 6px;
+        }
+
+        .client-logo-item img {
+            max-height: 100%;
+            max-width: 100%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            filter: grayscale(15%);
+            transition: 0.3s ease;
+        }
+
+        .client-logo-item img:hover {
+            filter: grayscale(0%);
+            transform: scale(1.06);
+        }
+
+        @keyframes scrollLogos {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* =========================================================
+           5. SERVICES SECTION
+        ========================================================= */
+
+        .services {
+            background: var(--light);
+        }
+
+        .service-list {
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+        }
+
+        .service-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .service-card:nth-child(even) .service-image {
+            order: 2;
+        }
+
+        .service-image {
+            min-height: 310px;
+        }
+
+        .service-image img {
+            height: 100%;
+            min-height: 310px;
+        }
+
+        .service-content {
+            padding: 45px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .service-number {
+            color: var(--accent);
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .service-content h3 {
+            color: var(--heading);
+            font-size: 23px;
+            line-height: 1.4;
+            margin-bottom: 15px;
+        }
+
+        .service-content p {
+            font-size: 14px;
+            line-height: 1.9;
+            margin-bottom: 22px;
+        }
+
+        .service-link {
+            color: var(--heading);
+            font-size: 13px;
+            font-weight: 700;
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 4px;
+            transition: 0.3s;
+        }
+
+        .service-link:hover {
+            color: var(--accent);
+        }
+
+        /* =========================================================
+           6. ABOUT SECTION
+        ========================================================= */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image img {
+            height: auto;
+            max-height: 600px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            object-fit: cover;
+        }
+
+        .about-badge {
+            position: absolute;
+            bottom: 25px;
+            right: -20px;
+            background: var(--primary-dark);
+            color: var(--white);
+            padding: 22px 26px;
+            border-radius: 8px;
+            text-align: center;
+            border-bottom: 3px solid var(--accent);
+            box-shadow: var(--shadow);
+        }
+
+        .about-badge strong {
+            display: block;
+            font-size: 26px;
+            color: #4ade80;
+        }
+
+        .about-badge span {
+            font-size: 11px;
+        }
+
+        .about-content .section-label,
+        .about-content .section-title {
+            text-align: left;
+        }
+
+        .about-content p {
+            font-size: 14px;
+            line-height: 1.95;
+            margin-bottom: 16px;
+        }
+
+        .about-highlight {
+            border-left: 3px solid var(--accent);
+            padding: 13px 18px;
+            background: var(--light);
+            color: var(--heading);
+            font-weight: 500;
+            font-size: 14px;
+            margin: 22px 0;
+        }
+
+        /* =========================================================
+           7. WHY CHOOSE US (3 CARDS: VALUES, VISION, MISSION)
+        ========================================================= */
+
+        .why-us {
+            background: var(--primary-dark);
+        }
+
+        .why-us .section-title {
+            color: var(--white);
+        }
+
+        .why-us .section-description {
+            color: rgba(255, 255, 255, 0.72);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .why-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 36px 28px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .why-card:hover {
+            transform: translateY(-7px);
+            border-color: var(--accent);
+        }
+
+        .why-icon {
+            width: 54px;
+            height: 54px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(30, 132, 73, 0.18);
+            border-radius: 8px;
+            margin-bottom: 22px;
+        }
+
+        .why-icon svg {
+            width: 28px;
+            height: 28px;
+            stroke: #4ade80;
+            fill: none;
+            stroke-width: 1.8;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .why-card h3 {
+            color: var(--white);
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .why-card p {
+            color: rgba(255, 255, 255, 0.72);
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        /* =========================================================
+           8. CLIENT REVIEWS (DEMO PLACEHOLDERS)
+        ========================================================= */
+
+        .reviews {
+            background: var(--light);
+        }
+
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .review-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 9px;
+            box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .review-stars {
+            color: var(--accent);
+            font-size: 18px;
+            letter-spacing: 3px;
+            margin-bottom: 16px;
+        }
+
+        .review-text {
+            color: var(--text);
+            font-size: 13px;
+            line-height: 1.9;
+            flex-grow: 1;
+            margin-bottom: 24px;
+        }
+
+        .reviewer {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-top: 1px solid var(--border);
+            padding-top: 18px;
+        }
+
+        .reviewer-avatar {
+            width: 42px;
+            height: 42px;
+            background: var(--primary);
+            color: #4ade80;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .reviewer-info strong {
+            display: block;
+            color: var(--heading);
+            font-size: 13px;
+        }
+
+        .reviewer-info span {
+            font-size: 11px;
+            color: #7c8782;
+        }
+
+        /* =========================================================
+           9. LOCATION SECTION
+        ========================================================= */
+
+        .location-card {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .location-info {
+            padding: 45px;
+            background: var(--primary-dark);
+            color: var(--white);
+        }
+
+        .location-info h3 {
+            font-size: 25px;
+            margin-bottom: 25px;
+        }
+
+        .location-detail {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 24px;
+        }
+
+        .location-detail-icon {
+            color: #4ade80;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .location-detail-icon svg {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+        }
+
+        .location-detail strong {
+            display: block;
+            font-size: 13px;
+            margin-bottom: 4px;
+        }
+
+        .location-detail span {
+            color: rgba(255, 255, 255, 0.78);
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        .map-container {
+            min-height: 420px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 420px;
+            border: none;
+        }
+
+        .map-link {
+            display: inline-block;
+            margin-top: 8px;
+            color: #4ade80;
+            font-size: 12px;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        /* =========================================================
+           10. OPENING HOURS
+        ========================================================= */
+
+        .opening-hours {
+            background: var(--light);
+        }
+
+        .hours-card {
+            max-width: 750px;
+            margin: auto;
+            background: var(--white);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            padding: 35px 40px;
+        }
+
+        .hours-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--border);
+            font-size: 14px;
+        }
+
+        .hours-row:last-child {
+            border-bottom: none;
+        }
+
+        .hours-row strong {
+            color: var(--heading);
+            font-weight: 600;
+        }
+
+        .hours-row span {
+            text-align: right;
+        }
+
+        /* =========================================================
+           11. FAQ SECTION
+        ========================================================= */
+
+        .faq-container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .faq-item {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            margin-bottom: 13px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 21px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            background: none;
+            border: none;
+            text-align: left;
+            color: var(--heading);
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .faq-question span:last-child {
+            color: var(--accent);
+            font-size: 22px;
+            transition: 0.3s;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease;
+        }
+
+        .faq-answer p {
+            padding: 0 24px 22px;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 250px;
+        }
+
+        .faq-item.active .faq-question span:last-child {
+            transform: rotate(45deg);
+        }
+
+        /* =========================================================
+           12. CALL TO ACTION
+        ========================================================= */
+
+        .cta-section {
+            padding: 85px 0;
+            background:
+                linear-gradient(rgba(7, 11, 9, 0.92), rgba(7, 11, 9, 0.92)),
+                url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1600&q=80') center/cover;
+            text-align: center;
+        }
+
+        .cta-content {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .cta-content h2 {
+            color: var(--white);
+            font-size: clamp(29px, 4vw, 42px);
+            line-height: 1.3;
+            margin-bottom: 18px;
+        }
+
+        .cta-content p {
+            color: rgba(255, 255, 255, 0.78);
+            font-size: 14px;
+            margin-bottom: 28px;
+        }
+
+        /* =========================================================
+           13. CONTACT SECTION
+        ========================================================= */
+
+        .contact {
+            background: var(--light);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .contact-card {
+            background: var(--white);
+            padding: 25px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            transition: 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            min-width: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--accent-light);
+            color: var(--accent);
+            border-radius: 8px;
+        }
+
+        .contact-icon svg {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+        }
+
+        .contact-card h3 {
+            color: var(--heading);
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+
+        .contact-card p {
+            font-size: 12px;
+            word-break: break-word;
+        }
+
+        .contact-card a {
+            color: var(--text);
+            transition: 0.2s;
+        }
+
+        .contact-card a:hover {
+            color: var(--accent);
+        }
+
+        /* =========================================================
+           14. FOOTER
+        ========================================================= */
+
+        .footer {
+            background: var(--primary-dark);
+            padding: 65px 0 25px;
+            color: rgba(255, 255, 255, 0.72);
+        }
+
+        .footer-main {
+            display: flex;
+            justify-content: space-between;
+            gap: 45px;
+            flex-wrap: wrap;
+            padding-bottom: 40px;
+        }
+
+        .footer-brand {
+            max-width: 340px;
+        }
+
+        .footer-brand .logo-img {
+            background: var(--white);
+            padding: 6px 10px;
+            border-radius: 6px;
+        }
+
+        .footer-brand p {
+            font-size: 13px;
+            line-height: 1.9;
+            margin-top: 18px;
+        }
+
+        .footer-links h3 {
+            color: var(--white);
+            font-size: 15px;
+            margin-bottom: 16px;
+        }
+
+        .footer-links a {
+            display: block;
+            font-size: 12px;
+            margin-bottom: 11px;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #4ade80;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 22px;
+            text-align: center;
+            font-size: 11px;
+        }
+
+        /* =========================================================
+           15. FLOATING CALL BUTTON
+        ========================================================= */
+
+        .call-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 999;
+            width: 58px;
+            height: 58px;
+            background: var(--accent);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 22px rgba(0, 0, 0, 0.28);
+            transition: 0.3s;
+        }
+
+        .call-float svg {
+            width: 28px;
+            height: 28px;
+            fill: #ffffff;
+        }
+
+        .call-float:hover {
+            background: var(--accent-hover);
+            transform: scale(1.1);
+        }
+
+        /* =========================================================
+           16. RESPONSIVE DESIGN
+        ========================================================= */
+
+        @media (max-width: 1000px) {
+            .nav-links {
+                gap: 17px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .why-grid,
+            .review-grid,
+            .contact-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about-grid {
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section {
+                padding: 75px 0;
+            }
+
+            .nav-container {
+                min-height: 72px;
+            }
+
+            .logo-img {
+                height: 40px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 72px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                display: flex;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                padding: 0 5%;
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.35s ease, padding 0.35s ease;
+                box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05);
+            }
+
+            .nav-links.active {
+                max-height: 450px;
+                padding: 15px 5% 25px;
+            }
+
+            .nav-links a {
+                padding: 13px 0;
+                border-bottom: 1px solid var(--border);
+                font-size: 14px;
+            }
+
+            .nav-links .nav-cta {
+                text-align: center;
+                margin-top: 15px;
+                border: none;
+            }
+
+            .hero {
+                min-height: 650px;
+                padding-top: 130px;
+            }
+
+            .hero-stats {
+                gap: 28px;
+            }
+
+            .service-card {
+                grid-template-columns: 1fr;
+            }
+
+            .service-card:nth-child(even) .service-image {
+                order: 0;
+            }
+
+            .service-image,
+            .service-image img {
+                min-height: 250px;
+                max-height: 300px;
+            }
+
+            .service-content {
+                padding: 30px;
+            }
+
+            .about-grid,
+            .location-card {
+                grid-template-columns: 1fr;
+            }
+
+            .about-badge {
+                right: 15px;
+            }
+
+            .location-info,
+            .hours-card {
+                padding: 28px;
+            }
+
+            .map-container,
+            .map-container iframe {
+                min-height: 350px;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .container {
+                width: 91%;
+            }
+
+            .section {
+                padding: 65px 0;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .why-grid,
+            .review-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hours-row {
+                font-size: 12px;
+                gap: 10px;
+            }
+
+            .footer-main {
+                flex-direction: column;
+                gap: 32px;
+            }
+
+            .call-float {
+                width: 52px;
+                height: 52px;
+                bottom: 18px;
+                right: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================================================
+         NAVIGATION
+    ========================================================== -->
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <img
+                    src="https://transtidalenergy.com/wp-content/uploads/2019/08/cropped-Transtidal-logo-1-1.png"
+                    alt="Transtidal Energy Limited Logo"
+                    class="logo-img">
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="tel:+2347018451863" class="nav-cta">Call Us</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+        </div>
+    </header>
+
+
+    <!-- =========================================================
+         HERO SECTION
+    ========================================================== -->
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L20 5V11C20 16 16.5 20 12 22C7.5 20 4 16 4 11V5L12 2Z"></path><path d="M8 12L11 15L16 9"></path></svg>
+                    Indigenous Oil &amp; Gas Servicing Company · Est. 2012
+                </div>
+
+                <h1>
+                    Engineering Excellence Across
+                    <span>Green &amp; Brown Fields.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Transtidal Energy is a wholly Indigenous Oil and Gas servicing
+                    company, founded in 2012 to assist operator companies in areas
+                    of Well Engineering services for green and brown fields.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        Contact Us →
+                    </a>
+
+                    <a
+                        href="https://drive.google.com/file/d/1663BkIeODEWNzRYtqrUYBYjz7imVpb56/view?usp=sharing"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-outline">
+                        Download Brochure
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <strong>190</strong>
+                        <span>O &amp; G Operations</span>
+                    </div>
+
+                    <div class="hero-stat">
+                        <strong>129</strong>
+                        <span>Marine Support Services</span>
+                    </div>
+
+                    <div class="hero-stat">
+                        <strong>128</strong>
+                        <span>Client Base</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================================
+         INFINITE CLIENT LOGO SLIDER
+    ========================================================== -->
+
+    <section class="clients-section" aria-label="Our Clients">
+        <div class="clients-title">Trusted by Industry Operators &amp; Partners</div>
+
+        <div class="slider-wrapper">
+            <div class="slider-track">
+                <!-- SET 1 -->
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/11.jpg" alt="Client Logo 1"></div>
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/Screenshot-2024-07-27-193944.jpg" alt="Client Logo 2"></div>
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/Screenshot-2024-07-27-194429.jpg" alt="Client Logo 3"></div>
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/Screenshot-2024-07-27-194134.jpg" alt="Client Logo 4"></div>
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/Screenshot-2024-07-27-194235.jpg" alt="Client Logo 5"></div>
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/Screenshot-2024-07-27-194725.jpg" alt="Client Logo 6"></div>
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/Screenshot-2024-07-27-194828.jpg" alt="Client Logo 7"></div>
+
+                <!-- SET 2 (DUPLICATED FOR SEAMLESS INFINITE LOOP) -->
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/11.jpg" alt="Client Logo 1"></div>
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/Screenshot-2024-07-27-193944.jpg" alt="Client Logo 2"></div>
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/Screenshot-2024-07-27-194429.jpg" alt="Client Logo 3"></div>
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/Screenshot-2024-07-27-194134.jpg" alt="Client Logo 4"></div>
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/Screenshot-2024-07-27-194235.jpg" alt="Client Logo 5"></div>
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/Screenshot-2024-07-27-194725.jpg" alt="Client Logo 6"></div>
+                <div class="client-logo-item"><img src="https://transtidalenergy.com/wp-content/uploads/2024/07/Screenshot-2024-07-27-194828.jpg" alt="Client Logo 7"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================================
+         SERVICES SECTION
+    ========================================================== -->
+
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">What We Do</div>
+                <h2 class="section-title">
+                    Our Energy &amp; Engineering Services
+                </h2>
+                <p class="section-description">
+                    We deliver technically driven solutions across well delivery,
+                    tubular management, asset optimization, EPC infrastructure,
+                    and regulated inspection services.
+                </p>
+            </div>
+
+            <div class="service-list">
+
+                <!-- SERVICE 01 -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=80"
+                            alt="Well Engineering and Drilling Services">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-number">01 / OUR SERVICES</div>
+                        <h3>Well Services</h3>
+                        <p>
+                            We deliver integrated and agile project management for well
+                            delivery alongside turnkey well services, first and second
+                            line wellhead rehabilitation, well intervention, tubular
+                            running, managed pressure drilling (MPD), and pore pressure
+                            analysis.
+                        </p>
+                        <a href="tel:+2347018451863" class="service-link">Enquire Now →</a>
+                    </div>
+                </div>
+
+                <!-- SERVICE 02 -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80"
+                            alt="OCTG Management and Tubular Procurement">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-number">02 / OUR SERVICES</div>
+                        <h3>OCTG Management</h3>
+                        <p>
+                            End-to-end procurement, shipping, storage, and inventory
+                            management of oil country tubular goods, including OEM and
+                            fabricated pup joints as well as accessories such as marker
+                            joints, couplings, test caps, test plugs, lift caps, subs,
+                            crossovers, and centralizers.
+                        </p>
+                        <a href="tel:+2347018451863" class="service-link">Enquire Now →</a>
+                    </div>
+                </div>
+
+                <!-- SERVICE 03 -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80"
+                            alt="Integrated Asset and Facility Management">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-number">03 / OUR SERVICES</div>
+                        <h3>Integrated Asset Management</h3>
+                        <p>
+                            Comprehensive asset oversight spanning seismic study and
+                            review, production maximization, production offtake
+                            coordination, and ongoing facility management.
+                        </p>
+                        <a href="tel:+2347018451863" class="service-link">Enquire Now →</a>
+                    </div>
+                </div>
+
+                <!-- SERVICE 04 -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=80"
+                            alt="Engineering Procurement and Construction">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-number">04 / OUR SERVICES</div>
+                        <h3>Engineering Procurement and Construction</h3>
+                        <p>
+                            Concept selection, design, procurement, construction, and
+                            commissioning for pipelines, flowlines, ROW hook-ups to
+                            wellheads and manifolds, wellhead jackets, and onshore and
+                            offshore production facility upgrades.
+                        </p>
+                        <a href="tel:+2347018451863" class="service-link">Enquire Now →</a>
+                    </div>
+                </div>
+
+                <!-- SERVICE 05 -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=80"
+                            alt="Industrial Inspection and Non-Destructive Testing">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-number">05 / OUR SERVICES</div>
+                        <h3>Inspection Services</h3>
+                        <p>
+                            Regulated OCTG inspection, API 570 pressure vessel
+                            inspection, rig and line pipe inspection, non-destructive
+                            testing (NDT), and CAT 4 &amp; 5 inspections conducted to
+                            strict industry standards.
+                        </p>
+                        <a href="tel:+2347018451863" class="service-link">Enquire Now →</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================================
+         ABOUT US
+    ========================================================== -->
+
+    <section class="section" id="about">
+        <div class="container">
+            <div class="about-grid">
+
+                <div class="about-image">
+                    <img
+                        src="https://transtidalenergy.com/wp-content/uploads/2024/07/Transtidal-Energy-Brochure-P-2-images-15-768x1086.jpg"
+                        alt="Transtidal Energy Operations Brochure">
+
+                    <div class="about-badge">
+                        <strong>100+ Yrs</strong>
+                        <span>Combined Experience</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <div class="section-label">About Transtidal Energy</div>
+
+                    <h2 class="section-title">
+                        Driven by Excellence Across Onshore &amp; Offshore Operations
+                    </h2>
+
+                    <p>
+                        Transtidal Energy is a wholly Indigenous Oil and Gas servicing
+                        company, founded in 2012 to assist operator companies in areas
+                        of Well Engineering services for Green and brown fields. We
+                        tested the industry with OCTG inspection and servicing, and
+                        excelled tremendously and gradually expanded our frontiers to
+                        turnkey well delivery services, Engineering procurement and
+                        construction for Pipeline works, Flowline and wellhead
+                        remediation services.
+                    </p>
+
+                    <p>
+                        As a limited liability company, we have a robust board
+                        comprising of professionals with impeccable industry
+                        experience, who are driven by passion of excellence. With such
+                        a healthy board, we pay much attention to excellence because
+                        we believe when we achieve excellence we don’t see our
+                        competitors. We have a track record of adequate service quality
+                        deliverables to our clients, paying special attention to
+                        industry best practices in Healthy and safe environment.
+                    </p>
+
+                    <p>
+                        Over the years the company with an indigenous perspective have
+                        built a world class brand with technologically driven delivery
+                        services and Eco friendly operational excellence. Transtidal
+                        Energy has excelled tremendously in the oil and gas industry
+                        with a team of combined industry experts totaling over 100
+                        years of combined industry experience, drawn from both onshore
+                        and offshore operations. As part of the companies growth we
+                        have invested so much in technology driven ideas to reduce time
+                        spent on operations and also to be able to deliver Bespoke
+                        services for special operations.
+                    </p>
+
+                    <div class="about-highlight">
+                        When we achieve excellence, we don’t see our competitors.
+                    </div>
+
+                    <a href="tel:+2347018451863" class="btn btn-primary">
+                        Talk to Our Team →
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================================
+         WHY CHOOSE US (CORE VALUES, VISION, MISSION)
+    ========================================================== -->
+
+    <section class="section why-us">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Who We Are</div>
+                <h2 class="section-title">
+                    Core Values, Vision &amp; Mission
+                </h2>
+                <p class="section-description">
+                    The guiding principles behind our commitment to operational
+                    safety, research-driven execution, and long-term partnerships.
+                </p>
+            </div>
+
+            <div class="why-grid">
+
+                <!-- CARD 1: CORE VALUES -->
+                <div class="why-card">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 2L20 6V12C20 16.5 16.5 20.5 12 22C7.5 20.5 4 16.5 4 12V6L12 2Z"></path>
+                            <path d="M9 12L11 14L15 10"></path>
+                        </svg>
+                    </div>
+                    <h3>Core Values</h3>
+                    <p>
+                        We believe in building suitable and sustainable client
+                        relationship in other to foster continuous futuristic business
+                        opportunity for our clients.
+                    </p>
+                </div>
+
+                <!-- CARD 2: VISION STATEMENT -->
+                <div class="why-card">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M1 12S5 4 12 4S23 12 23 12S19 20 12 20S1 12 1 12Z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>Vision Statement</h3>
+                    <p>
+                        To be a leading player in energy project, oil field servicing
+                        with a view in proven track record in research and development
+                        to meet the demanding need of energy services indigenously and
+                        the world at large.
+                    </p>
+                </div>
+
+                <!-- CARD 3: MISSION STATEMENT -->
+                <div class="why-card">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="9"></circle>
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <circle cx="12" cy="12" r="1.5" fill="#4ade80"></circle>
+                        </svg>
+                    </div>
+                    <h3>Mission Statement</h3>
+                    <p>
+                        To deliver well engineering and energy services to our
+                        prospective clientele both locally and International.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================================
+         CLIENT REVIEWS (DEMO PLACEHOLDERS)
+    ========================================================== -->
+
+    <section class="section reviews">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Client Feedback</div>
+                <h2 class="section-title">
+                    What Our Clients Say
+                </h2>
+                <p class="section-description">
+                    Demo testimonials highlighting typical operator feedback on
+                    well engineering, OCTG inspection, and EPC execution.
+                </p>
+            </div>
+
+            <div class="review-grid">
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">
+                        Transtidal Energy’s OCTG inspection and inventory team kept
+                        our offshore drilling campaign strictly on schedule with zero
+                        compliance delays. Reliable technical reporting from start to finish.
+                    </p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">OA</div>
+                        <div class="reviewer-info">
+                            <strong>Oluwaseun Adeyemi</strong>
+                            <span>Drilling Operations Lead (Demo Review)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">
+                        Their wellhead rehabilitation and second-line maintenance
+                        crew demonstrated strong HSE discipline and quick turnaround
+                        on our brownfield asset in the Niger Delta.
+                    </p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">CO</div>
+                        <div class="reviewer-info">
+                            <strong>Chinedu Okonkwo</strong>
+                            <span>Field Asset Manager (Demo Review)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">
+                        From line pipe procurement to NDT and final flowline hook-up,
+                        their engineering team communicated clearly and delivered
+                        quality work that met every specification.
+                    </p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">IB</div>
+                        <div class="reviewer-info">
+                            <strong>Ibrahim Bello</strong>
+                            <span>EPC Projects Coordinator (Demo Review)</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================================
+         LOCATION SECTION
+    ========================================================== -->
+
+    <section class="section" id="location">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Find Us</div>
+                <h2 class="section-title">
+                    Visit Our Office
+                </h2>
+                <p class="section-description">
+                    Reach our Lagos operations and commercial team in Lekki Phase 1.
+                </p>
+            </div>
+
+            <div class="location-card">
+
+                <div class="location-info">
+                    <h3>Our Office Location</h3>
+
+                    <div class="location-detail">
+                        <div class="location-detail-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 0C7.802 0 4 3.403 4 7.602C4 11.8 7.469 16.812 12 24C16.531 16.812 20 11.8 20 7.602C20 3.403 16.198 0 12 0ZM12 11C10.343 11 9 9.657 9 8C9 6.343 10.343 5 12 5C13.657 5 15 6.343 15 8C15 9.657 13.657 11 12 11Z"/></svg>
+                        </div>
+                        <div>
+                            <strong>Office Address</strong>
+                            <span>
+                                11 Akanni Bashorun St, off Grace Anjous Drive,
+                                Lekki Phase 1, Lagos, Nigeria.
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="location-detail">
+                        <div class="location-detail-icon">
+                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        </div>
+                        <div>
+                            <strong>Phone Number</strong>
+                            <span>
+                                <a href="tel:+2347018451863">0701 845 1863</a>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="location-detail">
+                        <div class="location-detail-icon">
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        </div>
+                        <div>
+                            <strong>Email Address</strong>
+                            <span>
+                                <a href="mailto:info@transtidalenergy.com">info@transtidalenergy.com</a>
+                            </span>
+                        </div>
+                    </div>
+
+                    <a
+                        href="https://maps.app.goo.gl/P6QCTTKFViYzaU5G7"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="map-link">
+                        Get Directions on Google Maps →
+                    </a>
+                </div>
+
+                <div class="map-container">
+                    <iframe
+                        src="https://maps.google.com/maps?q=11%20Akanni%20Bashorun%20St%2C%20Lekki%20Phase%201%2C%20Lagos&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Transtidal Energy Office Location">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================================
+         OPENING HOURS
+    ========================================================== -->
+
+    <section class="section opening-hours">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Business Hours</div>
+                <h2 class="section-title">
+                    Our Opening Hours
+                </h2>
+                <p class="section-description">
+                    Visit or call our office during standard business hours below.
+                </p>
+            </div>
+
+            <div class="hours-card">
+                <div class="hours-row"><strong>Monday</strong><span>8:00 AM – 5:00 PM</span></div>
+                <div class="hours-row"><strong>Tuesday</strong><span>8:00 AM – 5:00 PM</span></div>
+                <div class="hours-row"><strong>Wednesday</strong><span>8:00 AM – 5:00 PM</span></div>
+                <div class="hours-row"><strong>Thursday</strong><span>8:00 AM – 5:00 PM</span></div>
+                <div class="hours-row"><strong>Friday</strong><span>8:00 AM – 5:00 PM</span></div>
+                <div class="hours-row"><strong>Saturday</strong><span>Closed</span></div>
+                <div class="hours-row"><strong>Sunday</strong><span>Closed</span></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================================
+         FAQ SECTION (DEMO)
+    ========================================================== -->
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Need Answers?</div>
+                <h2 class="section-title">
+                    Frequently Asked Questions
+                </h2>
+                <p class="section-description">
+                    Demo Q&amp;As addressing common client inquiries on well delivery,
+                    OCTG supply, and inspection standards.
+                </p>
+            </div>
+
+            <div class="faq-container">
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you support both greenfield and brownfield operations?</span>
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Yes. Transtidal Energy supports operator companies with
+                            well engineering, intervention, and asset services across
+                            both greenfield developments and producing brownfields.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What standards govern your inspection services?</span>
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Our OCTG, rig, line pipe, NDT, API 570 pressure vessel,
+                            and CAT 4 &amp; 5 inspections are executed in accordance with
+                            regulated international oil and gas industry standards.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can you handle end-to-end OCTG procurement and storage?</span>
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Yes. We manage sourcing, shipping, storage, inventory
+                            control, pup joints, and tubular accessories including
+                            crossovers, subs, centralizers, and test plugs.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How can our team request a brochure or tender proposal?</span>
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            You can download our brochure directly from the hero
+                            section above, call our office line on 0701 845 1863, or
+                            email info@transtidalenergy.com with your project scope.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================================
+         CALL TO ACTION
+    ========================================================== -->
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>
+                    Partner With an Experienced Indigenous Energy Team
+                </h2>
+                <p>
+                    Discuss your upcoming well delivery, OCTG management,
+                    inspection, or EPC project with Transtidal Energy.
+                </p>
+                <a href="tel:+2347018451863" class="btn btn-primary">
+                    Call 0701 845 1863 →
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================================
+         CONTACT SECTION
+    ========================================================== -->
+
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Get in Touch</div>
+                <h2 class="section-title">
+                    Connect With Transtidal Energy
+                </h2>
+                <p class="section-description">
+                    Reach out via phone, email, or any of our official social channels below.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+
+                <!-- PHONE -->
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    </div>
+                    <div>
+                        <h3>Call Us</h3>
+                        <p><a href="tel:+2347018451863">0701 845 1863</a></p>
+                    </div>
+                </div>
+
+                <!-- EMAIL -->
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    </div>
+                    <div>
+                        <h3>Email Us</h3>
+                        <p><a href="mailto:info@transtidalenergy.com">info@transtidalenergy.com</a></p>
+                    </div>
+                </div>
+
+                <!-- FACEBOOK -->
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24"><path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z"/></svg>
+                    </div>
+                    <div>
+                        <h3>Facebook</h3>
+                        <p><a href="https://www.facebook.com/transtidalenergy/" target="_blank" rel="noopener noreferrer">facebook.com/transtidalenergy/</a></p>
+                    </div>
+                </div>
+
+                <!-- X (TWITTER) -->
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </div>
+                    <div>
+                        <h3>X</h3>
+                        <p><a href="https://twitter.com/transtidal" target="_blank" rel="noopener noreferrer">twitter.com/transtidal</a></p>
+                    </div>
+                </div>
+
+                <!-- LINKEDIN -->
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </div>
+                    <div>
+                        <h3>LinkedIn</h3>
+                        <p><a href="https://www.linkedin.com/company/transtidal-energy-limited/about/" target="_blank" rel="noopener noreferrer">linkedin.com/company/transtidal-energy-limited/about/</a></p>
+                    </div>
+                </div>
+
+                <!-- INSTAGRAM -->
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </div>
+                    <div>
+                        <h3>Instagram</h3>
+                        <p><a href="https://www.instagram.com/transtidal" target="_blank" rel="noopener noreferrer">instagram.com/transtidal</a></p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================================
+         FOOTER
+    ========================================================== -->
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <img
+                            src="https://transtidalenergy.com/wp-content/uploads/2019/08/cropped-Transtidal-logo-1-1.png"
+                            alt="Transtidal Energy Limited Logo"
+                            class="logo-img">
+                    </a>
+                    <p>
+                        A wholly Indigenous Oil and Gas servicing company founded in
+                        2012, delivering well engineering, OCTG management, EPC,
+                        asset management, and inspection services.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="#home">Home</a>
+                    <a href="#services">Our Services</a>
+                    <a href="#about">About Us</a>
+                    <a href="#location">Our Location</a>
+                    <a href="#contact">Contact Us</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Our Services</h3>
+                    <a href="#services">Well Services</a>
+                    <a href="#services">OCTG Management</a>
+                    <a href="#services">Integrated Asset Management</a>
+                    <a href="#services">Engineering Procurement &amp; Construction</a>
+                    <a href="#services">Inspection Services</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Contact</h3>
+                    <a href="tel:+2347018451863">0701 845 1863</a>
+                    <a href="mailto:info@transtidalenergy.com">info@transtidalenergy.com</a>
+                    <a href="https://www.facebook.com/transtidalenergy/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://twitter.com/transtidal" target="_blank" rel="noopener noreferrer">X</a>
+                    <a href="https://www.linkedin.com/company/transtidal-energy-limited/about/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://www.instagram.com/transtidal" target="_blank" rel="noopener noreferrer">Instagram</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; <span id="year"></span> Transtidal Energy Limited.
+                    All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- =========================================================
+         FLOATING CALL BUTTON
+    ========================================================== -->
+
+    <a
+        href="tel:+2347018451863"
+        class="call-float"
+        aria-label="Call Transtidal Energy">
+        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    </a>
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script>
+        /* MOBILE NAVIGATION */
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            menuToggle.textContent = navLinks.classList.contains('active') ? '✕' : '☰';
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuToggle.textContent = '☰';
+            });
+        });
+
+        /* FAQ ACCORDION */
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                faqItems.forEach(faq => faq.classList.remove('active'));
+                if (!isActive) item.classList.add('active');
+            });
+        });
+
+        /* DYNAMIC COPYRIGHT YEAR */
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
